@@ -247,7 +247,7 @@ npm run dev
 ## Published API:
 
 ```bash
-https://inventory-database-project-1.onrender.com
+https://inventory-database-project-1.onrender.com 
 ```
 <br>
 
