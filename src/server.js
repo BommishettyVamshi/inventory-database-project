@@ -15,7 +15,7 @@ app.use('/inventory', inventoryRoute);
 
 app.listen(PORT, () => {
     if(pool){
-        console.log('Database successfully connected...');  
+        console.log('Database successfully connected....');  
     }
     console.log(`Server is running on port ${PORT}...`);
 }   
