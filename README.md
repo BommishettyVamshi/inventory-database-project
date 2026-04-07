@@ -8,9 +8,10 @@ This is a simple backend-only project for inventory Database and APIs, built usi
 <br>
 
 ## Key Features
-* Creates Supplier
-* Creates Inventory
-* Gets each supplier total inventory value
+The application will: 
+* Create Supplier
+* Create Inventory
+* Get each supplier total inventory value
 
 <br>
 
@@ -110,10 +111,10 @@ PORT=your_port
 git clone https://github.com/BommishettyVamshi/inventory-database-project
 
 npm install
-npm run initDB
-npm run seed
+npm run initDB           # Create both tables 
+npm run seed             # seed data in both tables for better response
 
-npm start
+npm start                # starts the server
 #or
 npm run dev 
 
